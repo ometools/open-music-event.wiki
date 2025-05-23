@@ -1,5 +1,3 @@
-# White Labeled Apps
-
 White Labeled apps are custom-built iOS and Android mobile apps created for your organization, under your name and branding. 
 Importantly, these are **your organizations** apps, and are under your ownership. 
 Google and Apple require White Labeled apps to be owned by a specific businesses account, they will reject duplicate apps on the same account. Open Music Event can upload it to your app store account on your behalf, but you cannot have a branded app without your own app store accounts.
