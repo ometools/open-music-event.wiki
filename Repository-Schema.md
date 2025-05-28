@@ -104,7 +104,6 @@ The Portal:
 
     # > [!NOTE] The name of the artist must match the name of the included artist file (case sensitive)
     # > A mismatch will not show this performance on the artists bio, and users will not be able to see artists details from the schedule.
-
   - title: "Overgrown Sunset" # optionally override the title for a set.
     artist: Overgrowth
     startTime: 6:30 PM
@@ -126,21 +125,31 @@ The Portal:
     startTime: 9:30 PM
     endTime: 11:30 PM # The last performance of a schedule is required to have an endTime
 
+
+
+# This is a simple, and striaghtforward schedule. Many schedules just need this information.
   Ursus:
   - artist: Woofax
     time: 3:00 PM
+
   - artist: Tube Screamer
     time: 4:30 PM
+
   - artist: Skreid
     time: 5:30 PM
-  - artist: Rabbit Hole Records Crew
+
+  - title: Rabbit Hole Records Crew
+    artists:
+        - The Mad Hatter
+        - Alice in Chainz
+        - Queen of your Heart
     time: 6:30 PM
+
   - artist: Dragon Fli Empire
     time: 8:00 PM
+
   - artist: Def3
     time: 9:00 PM
- -
-
 ```
 
 ---
