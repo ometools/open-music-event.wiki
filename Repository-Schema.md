@@ -27,11 +27,14 @@ Defines a single organizer’s metadata.
 # required: organization name
 name: Wicked Woods
 
-# optional: Images are best
+# optional: Images should be logos, with transparency, and in a square format
 imageURL: https://example.com/logo.png 
+
 address: 123 Forest Ave, City, Country
 timeZone: America/Los_Angeles
+
 siteMapImageURL: https://example.com/site-map.png
+
 colorScheme:
   primaryColor: "#4A99EF"
   workshopsColor: "#FF6600"
