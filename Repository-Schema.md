@@ -25,8 +25,10 @@ Defines a single organizer’s metadata.
 
 ```yaml
 # required: organization name
-name: Woodrow Melling
-imageURL: https://example.com/logo.png
+name: Wicked Woods
+
+# optional: Images are best
+imageURL: https://example.com/logo.png 
 address: 123 Forest Ave, City, Country
 timeZone: America/Los_Angeles
 siteMapImageURL: https://example.com/site-map.png
